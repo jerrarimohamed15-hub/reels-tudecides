@@ -9,8 +9,8 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
   "stats": {
-   "fecha": "2026-12-02T13:02:27+00:00",
-   "likes": 0,
+   "fecha": "2026-12-02T20:36:39+00:00",
+   "likes": 1,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -25,7 +25,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
   "stats": {
-   "fecha": "2026-12-02T13:02:27+00:00",
+   "fecha": "2026-12-02T20:36:39+00:00",
    "likes": 1,
    "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -41,8 +41,8 @@
   "media_id": "18058974344809193",
   "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
   "stats": {
-   "fecha": "2026-12-02T13:02:27+00:00",
-   "likes": 44,
+   "fecha": "2026-12-02T20:36:39+00:00",
+   "likes": 66,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -57,9 +57,9 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
   "stats": {
-   "fecha": "2026-12-02T13:02:27+00:00",
-   "likes": 0,
-   "comentarios": 0,
+   "fecha": "2026-12-02T20:36:39+00:00",
+   "likes": 3,
+   "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
  },
@@ -73,7 +73,13 @@
   "comentario_id": "18092512118280413",
   "publicado": "2026-12-02T15:12:27+00:00",
   "media_id": "18648837511045982",
-  "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/"
+  "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/",
+  "stats": {
+   "fecha": "2026-12-02T20:36:39+00:00",
+   "likes": 181,
+   "comentarios": 4,
+   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+  }
  },
  {
   "id": "d04-top3-goles",
@@ -81,7 +87,17 @@
   "video": "videos/d04-top3-goles.mp4",
   "pie": "Los 3 goles más imposibles de la historia ⚽\n3️⃣ Roberto Carlos, Francia 1997\n2️⃣ Zlatan, Suecia - Inglaterra 2012\n1️⃣ Maradona, México 86\n¿Maradona por delante de Messi? 👀 Dime cuál quitarías del top y envíaselo a ese amigo que dice que Messi es mejor que Maradona 👇\n#futbol #maradona #zlatan #robertocarlos #golazo #historiadelfutbol #top3",
   "listo": true,
-  "comentario": "Yo sé que Zlatan en el 2 va a picar a más de uno 😅"
+  "comentario": "Yo sé que Zlatan en el 2 va a picar a más de uno 😅",
+  "comentario_id": "18138132223779796",
+  "publicado": "2026-12-02T20:36:39+00:00",
+  "media_id": "18128378008883779",
+  "enlace": "https://www.instagram.com/reel/DgdbU91z_sZ/",
+  "stats": {
+   "fecha": "2026-12-02T20:36:39+00:00",
+   "likes": 0,
+   "comentarios": 1,
+   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+  }
  },
  {
   "id": "d05-top3-nba",
