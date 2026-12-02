@@ -118,5 +118,12 @@
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
+ },
+ {
+  "id": "d03-top3-penaltis",
+  "titulo": "Top 3 penaltis más legendarios",
+  "video": "videos/d03-top3-penaltis.mp4",
+  "pie": "Los 3 penaltis más legendarios de la historia ⚽\n3️⃣ Baggio, Mundial 94\n2️⃣ Zidane, Mundial 2006\n1️⃣ Panenka, Eurocopa 76\n¿Tú cuál pondrías de número 1? Coméntalo 👇\n#futbol #penalti #panenka #zidane #baggio #historiadelfutbol #top3",
+  "listo": false
  }
 ]
