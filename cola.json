@@ -9,7 +9,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
   "stats": {
-   "fecha": "2026-12-02T11:41:55+00:00",
+   "fecha": "2026-12-02T13:02:27+00:00",
    "likes": 0,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -25,7 +25,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
   "stats": {
-   "fecha": "2026-12-02T11:41:55+00:00",
+   "fecha": "2026-12-02T13:02:27+00:00",
    "likes": 1,
    "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -41,8 +41,8 @@
   "media_id": "18058974344809193",
   "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
   "stats": {
-   "fecha": "2026-12-02T11:41:55+00:00",
-   "likes": 0,
+   "fecha": "2026-12-02T13:02:27+00:00",
+   "likes": 44,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -52,9 +52,16 @@
   "titulo": "03 Chernóbil, 1986",
   "video": "videos/03-chernobil.mp4",
   "pie": "Vives en Prípiat y anoche algo explotó en la central. ☢️\n🅰️ Te vas ya con tu familia\n🅱️ Esperas en casa\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #chernobil #tudecides #curiosidades #historiaenreels",
-  "publicado": null,
-  "media_id": null,
-  "listo": true
+  "publicado": "2026-12-02T13:02:27+00:00",
+  "media_id": "18104554313550968",
+  "listo": true,
+  "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
+  "stats": {
+   "fecha": "2026-12-02T13:02:27+00:00",
+   "likes": 0,
+   "comentarios": 0,
+   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+  }
  },
  {
   "id": "d01-panenka",
