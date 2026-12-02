@@ -133,6 +133,13 @@ def main():
         link = llamar(base, "GET", media_id, {"fields": "permalink"}).get("permalink")
     except RuntimeError:
         link = None
+    if reel.get("comentario"):  # primer comentario para abrir debate (fijarlo se hace a mano en la app)
+        try:
+            com = llamar(base, "POST", f"{media_id}/comments", {"message": reel["comentario"]})
+            reel["comentario_id"] = com.get("id")
+            print(f"Comentario publicado: {com.get('id')}")
+        except Exception as ex:
+            print(f"AVISO: no se pudo publicar el primer comentario: {ex}")
     reel["publicado"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     reel["media_id"] = media_id
     reel["enlace"] = link
