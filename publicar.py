@@ -3,7 +3,8 @@
 
 Uso:
   python3 publicar.py --comprobar   # solo comprueba el token y la cuenta, no publica
-  python3 publicar.py               # publica el siguiente reel pendiente y marca la cola
+  python3 publicar.py               # publica el siguiente reel pendiente, marca la cola y apunta estadísticas
+  python3 publicar.py --estadisticas  # solo actualiza las estadísticas de los reels publicados
 
 Lee el token de la variable de entorno IG_ACCESS_TOKEN (nunca lo imprime).
 """
@@ -49,6 +50,38 @@ def elegir_host():
     raise SystemExit("El token no funciona en ningún host:\n" + "\n".join(errores))
 
 
+def actualizar_estadisticas(base, cola):
+    """Apunta en cola.json las cifras de cada reel ya publicado. Nunca hace fallar la publicación."""
+    ahora = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    for e in cola:
+        mid = e.get("media_id")
+        if not mid:
+            continue
+        st = {"fecha": ahora}
+        try:
+            m = llamar(base, "GET", mid, {"fields": "like_count,comments_count"})
+            st["likes"] = m.get("like_count")
+            st["comentarios"] = m.get("comments_count")
+        except RuntimeError as err:
+            st["error"] = str(err)[:200]
+        try:
+            ins = llamar(base, "GET", f"{mid}/insights",
+                         {"metric": "views,reach,saved,shares"})
+            for d in ins.get("data", []):
+                vals = d.get("values") or [{}]
+                st[d["name"]] = vals[0].get("value", d.get("total_value", {}).get("value"))
+        except RuntimeError as err:
+            st["insights_error"] = str(err)[:200]
+        e["stats"] = st
+    print("ESTADÍSTICAS:")
+    for e in cola:
+        if e.get("stats"):
+            s = e["stats"]
+            print(f"  {e['id']}: vistas={s.get('views')} alcance={s.get('reach')} "
+                  f"likes={s.get('likes')} comentarios={s.get('comentarios')} "
+                  f"guardados={s.get('saved')} compartidos={s.get('shares')}")
+
+
 def main():
     if not TOKEN:
         raise SystemExit("Falta la variable de entorno IG_ACCESS_TOKEN.")
@@ -56,6 +89,10 @@ def main():
     print(f"Token válido. Cuenta: @{yo.get('username')} (host {base.split('/')[2]})")
 
     cola = json.load(open(COLA))
+    if "--estadisticas" in sys.argv:
+        actualizar_estadisticas(base, cola)
+        json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
+        return
     pendientes = [e for e in cola if e.get("listo") and not e.get("publicado")]
     print(f"Reels pendientes en la cola: {len(pendientes)}")
     if "--comprobar" in sys.argv:
@@ -64,6 +101,8 @@ def main():
         return
     if not pendientes:
         print("COLA_VACIA: no queda ningún reel por publicar.")
+        actualizar_estadisticas(base, cola)
+        json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
         return
 
     reel = pendientes[0]
@@ -95,6 +134,8 @@ def main():
     reel["enlace"] = link
     json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
     print(f"PUBLICADO {reel['id']} media_id={media_id} enlace={link}")
+    actualizar_estadisticas(base, cola)
+    json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
