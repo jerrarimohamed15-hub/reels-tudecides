@@ -64,10 +64,10 @@
   }
  },
  {
-  "id": "d01-panenka",
-  "titulo": "Panenka, Eurocopa 1976",
-  "video": "videos/d01-panenka.mp4",
-  "pie": "Último penalti de la final de la Eurocopa. Si marcas, sois campeones de Europa. ⚽\n🅰️ Fuerte a la esquina\n🅱️ Suave por el centro\n¿Tú qué habrías hecho? Comenta A o B 👇\n#futbol #panenka #eurocopa #penalti #tudecides #historiadelfutbol",
+  "id": "d03-top3-penaltis",
+  "titulo": "Top 3 penaltis más legendarios",
+  "video": "videos/d03-top3-penaltis.mp4",
+  "pie": "Los 3 penaltis más legendarios de la historia ⚽\n3️⃣ Baggio, Mundial 94\n2️⃣ Zidane, Mundial 2006\n1️⃣ Panenka, Eurocopa 76\n¿Tú cuál pondrías de número 1? Coméntalo 👇\n#futbol #penalti #panenka #zidane #baggio #historiadelfutbol #top3",
   "listo": true
  },
  {
@@ -77,13 +77,6 @@
   "pie": "\"Houston, tenemos un problema.\" Estás a 300.000 km de casa. 🚀\n🅰️ Motor principal y vuelta directa\n🅱️ Rodear la Luna y volver\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #apolo13 #espacio #tudecides #curiosidades",
   "publicado": null,
   "media_id": null,
-  "listo": true
- },
- {
-  "id": "d03-top3-penaltis",
-  "titulo": "Top 3 penaltis más legendarios",
-  "video": "videos/d03-top3-penaltis.mp4",
-  "pie": "Los 3 penaltis más legendarios de la historia ⚽\n3️⃣ Baggio, Mundial 94\n2️⃣ Zidane, Mundial 2006\n1️⃣ Panenka, Eurocopa 76\n¿Tú cuál pondrías de número 1? Coméntalo 👇\n#futbol #penalti #panenka #zidane #baggio #historiadelfutbol #top3",
   "listo": true
  },
  {
@@ -138,6 +131,13 @@
   "pie": "Semanas en alta mar y nadie ha visto tierra. La tripulación se rebela. ⛵\n🅰️ Te unes al motín\n🅱️ Le das 3 días más a Colón\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #colon #1492 #tudecides #curiosidades",
   "publicado": null,
   "media_id": null,
+  "listo": true
+ },
+ {
+  "id": "d01-panenka",
+  "titulo": "Panenka, Eurocopa 1976",
+  "video": "videos/d01-panenka.mp4",
+  "pie": "Último penalti de la final de la Eurocopa. Si marcas, sois campeones de Europa. ⚽\n🅰️ Fuerte a la esquina\n🅱️ Suave por el centro\n¿Tú qué habrías hecho? Comenta A o B 👇\n#futbol #panenka #eurocopa #penalti #tudecides #historiadelfutbol",
   "listo": true
  }
 ]
