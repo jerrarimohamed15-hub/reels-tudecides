@@ -100,7 +100,11 @@ def main():
             print(f"El siguiente sería: {pendientes[0]['id']}")
         return
     if not pendientes:
-        print("COLA_VACIA: no queda ningún reel por publicar.")
+        sin_publicar = [e for e in cola if not e.get("publicado")]
+        if sin_publicar:
+            print(f"SIN_LISTOS: hay {len(sin_publicar)} reels rehaciéndose y ninguno listo todavía; hoy no se publica nada.")
+        else:
+            print("COLA_VACIA: no queda ningún reel por publicar.")
         actualizar_estadisticas(base, cola)
         json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
         return
