@@ -9,7 +9,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
+   "fecha": "2026-12-03T20:41:56+00:00",
    "error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -24,7 +24,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
+   "fecha": "2026-12-03T20:41:56+00:00",
    "error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -39,7 +39,7 @@
   "media_id": "18058974344809193",
   "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
+   "fecha": "2026-12-03T20:41:56+00:00",
    "likes": 70,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -55,10 +55,9 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
-   "likes": 20,
-   "comentarios": 1,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+   "insights_error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
  },
  {
@@ -73,7 +72,7 @@
   "media_id": "18648837511045982",
   "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
+   "fecha": "2026-12-03T20:41:56+00:00",
    "likes": 235,
    "comentarios": 5,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -91,8 +90,8 @@
   "media_id": "18128378008883779",
   "enlace": "https://www.instagram.com/reel/DgdbU91z_sZ/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
-   "likes": 81,
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "likes": 84,
    "comentarios": 3,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -109,8 +108,8 @@
   "media_id": "18109780976143534",
   "enlace": "https://www.instagram.com/reel/DgfAnRcB9_f/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
-   "likes": 91,
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "likes": 107,
    "comentarios": 4,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -127,9 +126,9 @@
   "media_id": "18409598098206297",
   "enlace": "https://www.instagram.com/reel/DgfMKelNCeB/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
-   "likes": 52,
-   "comentarios": 1,
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "likes": 54,
+   "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
  },
@@ -145,9 +144,9 @@
   "media_id": "18113847029624057",
   "enlace": "https://www.instagram.com/reel/DgfnlHjhlru/",
   "stats": {
-   "fecha": "2026-12-03T17:02:25+00:00",
-   "likes": 0,
-   "comentarios": 1,
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "likes": 19,
+   "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
  },
@@ -157,7 +156,17 @@
   "video": "videos/d07-top3-records.mp4",
   "pie": "Los 3 récords que nadie batirá 🏆\n3️⃣ Messi, 91 goles en 2012\n2️⃣ Wilt Chamberlain, 100 puntos en un partido\n1️⃣ Usain Bolt, 9,58 en los 100 metros\n¿Cuál de estos 3 cae primero? 🏃 Apuesta en comentarios y envíaselo a ese amigo que se cree más rápido que Bolt 👇\n#deporte #records #messi #usainbolt #nba #atletismo #top3",
   "listo": true,
-  "comentario": "Yo digo que ninguno en los próximos 20 años."
+  "comentario": "Yo digo que ninguno en los próximos 20 años.",
+  "comentario_id": "17917663170481564",
+  "publicado": "2026-12-03T20:41:56+00:00",
+  "media_id": "18130122346675445",
+  "enlace": "https://www.instagram.com/reel/DggAt4_hYPy/",
+  "stats": {
+   "fecha": "2026-12-03T20:41:56+00:00",
+   "likes": 0,
+   "comentarios": 1,
+   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+  }
  },
  {
   "id": "d08-top3-mejores",
