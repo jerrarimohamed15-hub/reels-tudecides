@@ -7,8 +7,11 @@ Uso:
   python3 publicar.py --estadisticas  # solo actualiza las estadísticas de los reels publicados
 
 Lee el token de la variable de entorno IG_ACCESS_TOKEN (nunca lo imprime).
+Antes de subir reserva el reel con un commit en main y mira los últimos reels de la
+cuenta, para que dos ejecuciones a la vez (o un reel subido a mano) no lo dupliquen.
+Al terminar hace él mismo commit y push de cola.json en main.
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error, datetime
+import json, os, sys, time, urllib.parse, urllib.request, urllib.error, datetime, subprocess, socket
 
 IG_USER_ID = "17841480783559001"
 BASE_VIDEO = "https://jerrarimohamed15-hub.github.io/reels-tudecides/"
@@ -17,6 +20,68 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 COLA = os.path.join(AQUI, "cola.json")
 
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+RESERVA_MIN = 40  # minutos que dura una reserva antes de considerarla abandonada
+
+
+# --- Protección contra publicar dos veces (dos tareas o dos hilos a la vez) ---
+# Cada ejecución corre en un contenedor distinto, así que el bloqueo se hace en git:
+# antes de subir nada se hace push a main de un commit que marca el reel como
+# "reservado". Si otro ya lo empujó, el push se rechaza y esta ejecución se para.
+
+def git(*args, check=True):
+    r = subprocess.run(["git", "-C", AQUI, *args], capture_output=True, text=True)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()[-300:]}")
+    return r
+
+
+def sincronizar_main():
+    """Deja la copia local en el último origin/main. Para si hay cambios sin guardar."""
+    git("fetch", "-q", "origin", "main")
+    sucio = git("status", "--porcelain", "--", "cola.json").stdout.strip()
+    if sucio:
+        raise SystemExit("ABORTADO: cola.json tiene cambios sin commit; no publico para no pisar la cola.")
+    git("checkout", "-q", "-B", "main", "origin/main")
+
+
+def empujar(mensaje):
+    git("add", "cola.json")
+    git("commit", "-q", "-m", mensaje)
+    r = git("-c", "push.negotiate=true", "push", "-q", "origin", "main", check=False)
+    return r.returncode == 0
+
+
+def ahora_utc():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def reserva_viva(reel):
+    t = reel.get("reservado")
+    if not t:
+        return False
+    try:
+        edad = ahora_utc() - datetime.datetime.fromisoformat(t)
+    except ValueError:
+        return False
+    return edad < datetime.timedelta(minutes=RESERVA_MIN)
+
+
+def _norm(txt):
+    return " ".join((txt or "").split())[:120].lower()
+
+
+def ya_en_instagram(base, reel):
+    """Busca en los últimos reels de la cuenta uno con el mismo pie. Devuelve el media o None."""
+    try:
+        r = llamar(base, "GET", f"{IG_USER_ID}/media",
+                   {"fields": "id,caption,permalink,timestamp", "limit": "15"})
+    except RuntimeError as e:
+        raise SystemExit(f"ABORTADO: no pude comprobar los últimos reels de la cuenta ({e}); no publico a ciegas.")
+    pie = _norm(reel.get("pie"))
+    for m in r.get("data", []):
+        if pie and _norm(m.get("caption")) == pie:
+            return m
+    return None
 
 
 def llamar(base, metodo, ruta, datos=None):
@@ -83,6 +148,9 @@ def actualizar_estadisticas(base, cola):
 
 
 def main():
+    raros = [a for a in sys.argv[1:] if a not in ("--comprobar", "--estadisticas")]
+    if raros:
+        raise SystemExit(f"Opción desconocida {raros}; no publico nada. Usa --comprobar, --estadisticas o nada.")
     if not TOKEN:
         raise SystemExit("Falta la variable de entorno IG_ACCESS_TOKEN.")
     base, yo = elegir_host()
@@ -109,7 +177,40 @@ def main():
         json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
         return
 
-    reel = pendientes[0]
+    # 1) Reservar el reel en main (bloqueo). Si otro llegó antes, el push falla y paramos.
+    for intento in range(3):
+        sincronizar_main()
+        cola = json.load(open(COLA))
+        pendientes = [e for e in cola if e.get("listo") and not e.get("publicado")]
+        if not pendientes:
+            print("YA_PUBLICADO: otra ejecución acaba de publicar el reel pendiente; no subo nada.")
+            return
+        reel = pendientes[0]
+        if reserva_viva(reel):
+            print(f"RESERVADO: {reel['id']} lo está publicando otra ejecución "
+                  f"(desde {reel['reservado']}); no subo nada.")
+            return
+        reel["reservado"] = ahora_utc().isoformat(timespec="seconds")
+        reel["reservado_por"] = socket.gethostname()
+        json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
+        if empujar(f"Reservado {reel['id']}"):
+            break
+        print("Otra ejecución cambió la cola a la vez; vuelvo a mirar…")
+    else:
+        raise SystemExit("ABORTADO: no pude reservar el reel en main tras 3 intentos; no publico.")
+
+    # 2) Comprobar en la propia cuenta que no esté ya subido (p. ej. a mano).
+    previo = ya_en_instagram(base, reel)
+    if previo:
+        reel["publicado"] = previo.get("timestamp") or ahora_utc().isoformat(timespec="seconds")
+        reel["media_id"] = previo["id"]
+        reel["enlace"] = previo.get("permalink")
+        reel.pop("reservado", None); reel.pop("reservado_por", None)
+        json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
+        empujar(f"Ya estaba publicado {reel['id']}")
+        print(f"YA_PUBLICADO: {reel['id']} ya estaba en la cuenta ({previo.get('permalink')}); no lo subo otra vez.")
+        return
+
     video_url = BASE_VIDEO + reel["video"]
     print(f"Publicando {reel['id']} desde {video_url}")
     cont = llamar(base, "POST", f"{IG_USER_ID}/media", {
@@ -143,10 +244,15 @@ def main():
     reel["publicado"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     reel["media_id"] = media_id
     reel["enlace"] = link
+    reel.pop("reservado", None); reel.pop("reservado_por", None)
     json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
     print(f"PUBLICADO {reel['id']} media_id={media_id} enlace={link}")
     actualizar_estadisticas(base, cola)
     json.dump(cola, open(COLA, "w"), ensure_ascii=False, indent=1)
+    if empujar(f"Publicado {reel['id']}"):
+        print("cola.json subido a main.")
+    else:
+        print("AVISO: no pude subir cola.json a main; haz commit y push a mano.")
 
 
 if __name__ == "__main__":
