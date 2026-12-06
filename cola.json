@@ -281,5 +281,13 @@
    "error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
+ },
+ {
+  "id": "d16-ruleta-cannavaro-haaland",
+  "titulo": "La ruleta: Cannavaro contra Haaland",
+  "video": "videos/d16-ruleta-cannavaro-haaland.mp4",
+  "pie": "Eres el portero. La ruleta te da a Cannavaro de defensa… y a Haaland viniendo a por ti 🎡⚽\nCannavaro: 1,76. Haaland: 1,95. 19 centímetros más.\nPero hay un dato real: Cannavaro tiene el Balón de Oro de 2006, el último que ganó un defensa. Haaland, ninguno 🏆\n\n¿A quién meto mañana en la ruleta? 👇\n\n#futbol #haaland #cannavaro #mancity #italia #parati #viral",
+  "listo": true,
+  "comentario": "Propón el próximo duelo de la ruleta: defensa leyenda contra delantero actual 👇"
  }
 ]
