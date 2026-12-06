@@ -1,303 +1,311 @@
 [
- {
-  "id": "01-pompeya",
-  "titulo": "01 Pompeya, 79 d.C.",
-  "video": "videos/01-pompeya.mp4",
-  "pie": "El Vesubio acaba de explotar y estás en Pompeya. 🌋\n🅰️ Huyes al puerto bajo la lluvia de piedras\n🅱️ Te encierras en casa\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #pompeya #tudecides #curiosidades #historiaenreels",
-  "publicado": "2026-12-02T05:31:43+00:00",
-  "media_id": "17910225966599247",
-  "listo": true,
-  "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
-   "insights_error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+  {
+    "id": "01-pompeya",
+    "titulo": "01 Pompeya, 79 d.C.",
+    "video": "videos/01-pompeya.mp4",
+    "pie": "El Vesubio acaba de explotar y estás en Pompeya. 🌋\n🅰️ Huyes al puerto bajo la lluvia de piedras\n🅱️ Te encierras en casa\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #pompeya #tudecides #curiosidades #historiaenreels",
+    "publicado": "2026-12-02T05:31:43+00:00",
+    "media_id": "17910225966599247",
+    "listo": true,
+    "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+      "insights_error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+    }
+  },
+  {
+    "id": "02-lisboa",
+    "titulo": "02 Lisboa, 1755",
+    "video": "videos/02-lisboa.mp4",
+    "pie": "Es Todos los Santos y la tierra empieza a temblar bajo Lisboa. 🏚️\n🅰️ Bajas al puerto con todos\n🅱️ Subes a las colinas\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #lisboa #terremoto #tudecides #curiosidades",
+    "publicado": "2026-12-02T08:29:06+00:00",
+    "media_id": "18188544997420786",
+    "listo": true,
+    "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+      "insights_error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+    }
+  },
+  {
+    "id": "d02-jordan",
+    "titulo": "Jordan, final NBA 1998",
+    "video": "videos/d02-jordan.mp4",
+    "pie": "Quedan 40 segundos de la final de la NBA y pierdes de 3. 🏀\n🅰️ Pides tiempo muerto y preparas la jugada\n🅱️ No paras y atacas tú solo\n¿Tú qué habrías hecho? Comenta A o B 👇\n#nba #baloncesto #jordan #tudecides #deporte #historiadeldeporte",
+    "listo": true,
+    "publicado": "2026-12-02T11:41:55+00:00",
+    "media_id": "18058974344809193",
+    "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 70,
+      "comentarios": 0,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "03-chernobil",
+    "titulo": "03 Chernóbil, 1986",
+    "video": "videos/03-chernobil.mp4",
+    "pie": "Vives en Prípiat y anoche algo explotó en la central. ☢️\n🅰️ Te vas ya con tu familia\n🅱️ Esperas en casa\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #chernobil #tudecides #curiosidades #historiaenreels",
+    "publicado": "2026-12-02T13:02:27+00:00",
+    "media_id": "18104554313550968",
+    "listo": true,
+    "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+      "insights_error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+    }
+  },
+  {
+    "id": "d03-top3-penaltis",
+    "titulo": "Top 3 penaltis más legendarios",
+    "video": "videos/d03-top3-penaltis.mp4",
+    "pie": "Los 3 penaltis más legendarios de la historia ⚽\n3️⃣ Baggio, Mundial 94\n2️⃣ Zidane, Mundial 2006\n1️⃣ Panenka, Eurocopa 76\n¿Zidane por detrás de Panenka? 👀 Dime cuál cambiarías de puesto y envíaselo a ese amigo que siempre falla los penaltis 👇\n#futbol #penalti #panenka #zidane #baggio #historiadelfutbol #top3",
+    "listo": true,
+    "comentario": "Para mí el de Zidane es el número 1: picarla en una final del Mundial contra Buffon… ¿o no? 👇",
+    "comentario_id": "18092512118280413",
+    "publicado": "2026-12-02T15:12:27+00:00",
+    "media_id": "18648837511045982",
+    "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 238,
+      "comentarios": 5,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d04-top3-goles",
+    "titulo": "Top 3 goles más imposibles",
+    "video": "videos/d04-top3-goles.mp4",
+    "pie": "Los 3 goles más imposibles de la historia ⚽\n3️⃣ Roberto Carlos, Francia 1997\n2️⃣ Zlatan, Suecia - Inglaterra 2012\n1️⃣ Maradona, México 86\n¿Maradona por delante de Messi? 👀 Dime cuál quitarías del top y envíaselo a ese amigo que dice que Messi es mejor que Maradona 👇\n#futbol #maradona #zlatan #robertocarlos #golazo #historiadelfutbol #top3",
+    "listo": true,
+    "comentario": "Yo sé que Zlatan en el 2 va a picar a más de uno 😅",
+    "comentario_id": "18138132223779796",
+    "publicado": "2026-12-02T20:36:39+00:00",
+    "media_id": "18128378008883779",
+    "enlace": "https://www.instagram.com/reel/DgdbU91z_sZ/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 84,
+      "comentarios": 3,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d05-top3-nba",
+    "titulo": "Top 3 tiros más famosos de la NBA",
+    "video": "videos/d05-top3-nba.mp4",
+    "pie": "Los 3 tiros más famosos de la NBA 🏀\n3️⃣ Kawhi Leonard, 2019\n2️⃣ Ray Allen, Finales 2013\n1️⃣ Michael Jordan, Finales 1998\n¿Jordan por delante de cualquier tiro de LeBron? 🏀 Defiéndete en comentarios y envíaselo a ese amigo que dice que LeBron es mejor que Jordan 👇\n#nba #baloncesto #jordan #kawhileonard #rayallen #lebron #top3",
+    "listo": true,
+    "comentario": "El de Kawhi es el más bonito y lo sabéis 👇",
+    "comentario_id": "17938163976143314",
+    "publicado": "2026-12-03T11:21:44+00:00",
+    "media_id": "18109780976143534",
+    "enlace": "https://www.instagram.com/reel/DgfAnRcB9_f/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 128,
+      "comentarios": 4,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d10-montanas-goles",
+    "titulo": "Montañas de goles: Cristiano en el Madrid vs Messi en el Barça",
+    "video": "videos/d10-montanas-goles.mp4",
+    "pie": "Si juntas todos sus goles en un solo club… ⚽\n⚪ Cristiano, Real Madrid: 450 goles en 438 partidos (9 temporadas)\n🟡 Messi, Barça: 672 goles en 778 partidos (17 temporadas)\n\n¿Qué vale más: la montaña más alta o la más rápida? 👇\n\n#messi #cristiano #realmadrid #barça #futbol #goles",
+    "listo": true,
+    "comentario": "450 en 9 temporadas es una locura… pero 672 son 672 🤯",
+    "comentario_id": "18143084803767253",
+    "publicado": "2026-12-03T13:03:14+00:00",
+    "media_id": "18409598098206297",
+    "enlace": "https://www.instagram.com/reel/DgfMKelNCeB/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 56,
+      "comentarios": 3,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d06-top3-remontadas",
+    "titulo": "Top 3 remontadas más locas",
+    "video": "videos/d06-top3-remontadas.mp4",
+    "pie": "Las 3 remontadas más locas del fútbol ⚽\n3️⃣ Manchester United, final de Champions 1999\n2️⃣ Liverpool, Estambul 2005\n1️⃣ Barcelona 6-1 PSG, 2017\n¿Cuál te dolió más ver? ⚽ Comenta y menciona a quien lo sufrió 👇\n#futbol #championsleague #remontada #barcelona #liverpool #manchesterunited #top3",
+    "listo": true,
+    "comentario": "Si eres del Milan, lo siento 😬",
+    "comentario_id": "18183451501431908",
+    "publicado": "2026-12-03T17:02:25+00:00",
+    "media_id": "18113847029624057",
+    "enlace": "https://www.instagram.com/reel/DgfnlHjhlru/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 19,
+      "comentarios": 2,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d07-top3-records",
+    "titulo": "Top 3 récords que nadie batirá",
+    "video": "videos/d07-top3-records.mp4",
+    "pie": "Los 3 récords que nadie batirá 🏆\n3️⃣ Messi, 91 goles en 2012\n2️⃣ Wilt Chamberlain, 100 puntos en un partido\n1️⃣ Usain Bolt, 9,58 en los 100 metros\n¿Cuál de estos 3 cae primero? 🏃 Apuesta en comentarios y envíaselo a ese amigo que se cree más rápido que Bolt 👇\n#deporte #records #messi #usainbolt #nba #atletismo #top3",
+    "listo": true,
+    "comentario": "Yo digo que ninguno en los próximos 20 años.",
+    "comentario_id": "17917663170481564",
+    "publicado": "2026-12-03T20:41:56+00:00",
+    "media_id": "18130122346675445",
+    "enlace": "https://www.instagram.com/reel/DggAt4_hYPy/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 63,
+      "comentarios": 2,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d12-yamal-messi-18",
+    "titulo": "Lamine vs Messi a los 18",
+    "video": "videos/d12-yamal-messi-18.mp4",
+    "pie": "Lamine Yamal vs Messi antes de cumplir 18 años ⚽🔥\nGoles: Lamine 31 – Messi 1\nAsistencias: Lamine 43 – Messi 0\nTítulos: Lamine 5 (con la Eurocopa) – Messi 1\n\n4-0 para Lamine... pero Messi acabó con 8 Balones de Oro.\n\n¿Lamine llegará a 8? 👇\n\n#futbol #lamineyamal #messi #fcbarcelona #barcelona #balondeoro #parati #viral",
+    "listo": true,
+    "comentario": "4-0 a los 18... pero las carreras se ganan al final 👀",
+    "comentario_id": "18142945594711259",
+    "publicado": "2026-12-03T23:51:56+00:00",
+    "media_id": "18102926342533839",
+    "enlace": "https://www.instagram.com/reel/DggWd0_hnQH/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 655,
+      "comentarios": 54,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d08-top3-mejores",
+    "titulo": "Top 3 mejores del mundo ahora",
+    "video": "videos/d08-top3-mejores.mp4",
+    "pie": "Top 3 mejores jugadores del mundo ahora mismo 🌍⚽\n3️⃣ Lamine Yamal, campeón del mundo con 19 años\n2️⃣ Kylian Mbappé, Bota de Oro y máximo goleador de la historia de los Mundiales\n1️⃣ Harry Kane, Balón de Oro 2026\n\n¿Cambias el orden? Te leo en comentarios 👇\n\n#futbol #lamineyamal #mbappe #harrykane #balondeoro #realmadrid #parati #viral",
+    "listo": false,
+    "comentario": "Haaland fuera del top 3… ¿me he pasado? 👀"
+  },
+  {
+    "id": "d13-bellingham-fermin",
+    "video": "videos/d13-bellingham-fermin.mp4",
+    "pie": "Fermín vs Bellingham, al VAR ⚽🔥\nGoles esta temporada: Fermín 9 – Bellingham 7\nAsistencias: Fermín 7 – Bellingham 6\nGoles en Clásicos: Bellingham 4 – Fermín 2\nChampions: Bellingham 1 – Fermín 0\n\n2-2. ¿Con quién te quedas? 👇\n\n#futbol #fermin #bellingham #barcelona #realmadrid #parati #viral",
+    "listo": true,
+    "comentario": "103 millones contra uno de la cantera… y empate 👀",
+    "comentario_id": "18166455685436068",
+    "publicado": "2026-12-04T10:21:02+00:00",
+    "media_id": "17980773720073945",
+    "enlace": "https://www.instagram.com/reel/DghecBxuWZB/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 33,
+      "comentarios": 2,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d09-messi-cristiano",
+    "titulo": "Messi vs Cristiano",
+    "video": "videos/d09-messi-cristiano.mp4",
+    "pie": "Messi o Cristiano: hoy no te escapas 🐐\n🔵 Messi: +400 asistencias, 8 Balones de Oro y el Mundial 2022\n🔴 Cristiano: +980 goles oficiales, 5 Champions y rumbo a los 1.000\n\n❤️ Like si eliges a Messi\n💬 Comenta si vas con Cristiano\n\n#futbol #messi #cristianoronaldo #cr7 #realmadrid #barcelona #parati #viral",
+    "listo": true,
+    "comentario": "Yo ya he elegido… pero no lo digo hasta ver cuántos comentarios hay 😏",
+    "comentario_id": "17924029164535110",
+    "publicado": "2026-12-04T13:02:22+00:00",
+    "media_id": "18352929730248504",
+    "enlace": "https://www.instagram.com/reel/Dghw6pCoEtR/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 61,
+      "comentarios": 4,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d11-bolt-ventaja",
+    "titulo": "¿Cuánta ventaja necesitas para ganar a Bolt?",
+    "video": "videos/d11-bolt-ventaja.mp4",
+    "pie": "¿Cuántos metros de ventaja necesitas para ganar a Usain Bolt? 🏃‍♂️⚡\nBolt: 100 m en 9,58 s (récord mundial, Berlín 2009)\nUna persona normal: unos 15 s\n\nCon 20 m te pasa. Con 35 te gana por los pelos. Necesitas 37 😳\n\n¿Cuántos metros le darías a tu amigo el rápido? 👇\n\n#usainbolt #deporte #atletismo #100metros #reto #parati #viral",
+    "listo": true,
+    "comentario": "Yo con 50 metros tampoco lo tengo claro 😅",
+    "comentario_id": "17989836374891833",
+    "publicado": "2026-12-04T17:41:48+00:00",
+    "media_id": "18087624512527240",
+    "enlace": "https://www.instagram.com/reel/DgiQ5hihqOS/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 43,
+      "comentarios": 2,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d14-haaland-mbappe",
+    "titulo": "Haaland vs Mbappé, al VAR",
+    "video": "videos/d14-haaland-mbappe.mp4",
+    "pie": "Haaland vs Mbappé, al VAR 🎰⚽\nGoles esta temporada: Mbappé 20 – Haaland 16\nGoles en Champions: Haaland 62 en 62 – Mbappé 76 en 103\nMundial 2026: Mbappé 10 – Haaland 7\nChampions ganadas: Haaland 1 – Mbappé 0\n\n2-2. ¿Quién es mejor de verdad? 👇\n\n#futbol #haaland #mbappe #mancity #realmadrid #parati #viral",
+    "listo": true,
+    "comentario": "Un gol por partido en Champions… y aun así empate 👀",
+    "comentario_id": "18081242441573845",
+    "publicado": "2026-12-04T20:37:14+00:00",
+    "media_id": "18130777855929837",
+    "enlace": "https://www.instagram.com/reel/Dgik95zyL8Q/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 1,
+      "comentarios": 1,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d15-ruleta-ramos-lamine",
+    "titulo": "La ruleta: Ramos contra Lamine",
+    "video": "videos/d15-ruleta-ramos-lamine.mp4",
+    "pie": "Eres el portero. La ruleta te da a Ramos de defensa… y a Lamine viniendo a por ti 🎡⚽\nRamos: 40 años y más de 30 expulsiones. Lamine: 19.\nLa tercera jugada pasó de verdad: 29 de septiembre de 2023, Barça 1-0 Sevilla 😅\n\n¿A quién meto mañana en la ruleta? 👇\n\n#futbol #lamineyamal #sergioramos #barcelona #realmadrid #parati #viral",
+    "listo": true,
+    "comentario": "Propón el próximo duelo de la ruleta: defensa contra delantero 👇",
+    "comentario_id": "18143907532625333",
+    "publicado": "2026-12-05T13:01:25+00:00",
+    "media_id": "18122275120998753",
+    "enlace": "https://www.instagram.com/reel/DgkVmdjhfEh/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+      "insights_error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
+    }
+  },
+  {
+    "id": "d16-ruleta-cannavaro-haaland",
+    "titulo": "La ruleta: Cannavaro contra Haaland",
+    "video": "videos/d16-ruleta-cannavaro-haaland.mp4",
+    "pie": "Eres el portero. La ruleta te da a Cannavaro de defensa… y a Haaland viniendo a por ti 🎡⚽\nCannavaro: 1,76. Haaland: 1,95. 19 centímetros más.\nPero hay un dato real: Cannavaro tiene el Balón de Oro de 2006, el último que ganó un defensa. Haaland, ninguno 🏆\n\n¿A quién meto mañana en la ruleta? 👇\n\n#futbol #haaland #cannavaro #mancity #italia #parati #viral",
+    "listo": true,
+    "comentario": "Propón el próximo duelo de la ruleta: defensa leyenda contra delantero actual 👇",
+    "comentario_id": "18102929645649267",
+    "publicado": "2026-12-06T12:04:10+00:00",
+    "media_id": "18143114068723531",
+    "enlace": "https://www.instagram.com/reel/Dgmz2FOBQay/",
+    "stats": {
+      "fecha": "2026-12-06T12:04:10+00:00",
+      "likes": 0,
+      "comentarios": 1,
+      "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+    }
+  },
+  {
+    "id": "d17-messi-91-goles",
+    "titulo": "Messi y sus 91 goles de 2012",
+    "video": "videos/d17-messi-91-goles.mp4",
+    "pie": "91 goles en un solo año. Nadie lo ha vuelto a hacer ⚽🔥\nEl récord de Gerd Müller (85) llevaba 40 años intacto… hasta que llegó el 9 de diciembre de 2012 contra el Betis.\n79 con el Barça y 12 con Argentina 🐐\n\n¿Alguien lo batirá algún día? 👇\n\n#futbol #messi #leomessi #barcelona #fcbarcelona #argentina #parati #viral",
+    "listo": true,
+    "comentario": "¿Quién crees que podría acercarse a los 91? Haaland, Mbappé, Lamine… 👇"
   }
- },
- {
-  "id": "02-lisboa",
-  "titulo": "02 Lisboa, 1755",
-  "video": "videos/02-lisboa.mp4",
-  "pie": "Es Todos los Santos y la tierra empieza a temblar bajo Lisboa. 🏚️\n🅰️ Bajas al puerto con todos\n🅱️ Subes a las colinas\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #lisboa #terremoto #tudecides #curiosidades",
-  "publicado": "2026-12-02T08:29:06+00:00",
-  "media_id": "18188544997420786",
-  "listo": true,
-  "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
-   "insights_error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
-  }
- },
- {
-  "id": "d02-jordan",
-  "titulo": "Jordan, final NBA 1998",
-  "video": "videos/d02-jordan.mp4",
-  "pie": "Quedan 40 segundos de la final de la NBA y pierdes de 3. 🏀\n🅰️ Pides tiempo muerto y preparas la jugada\n🅱️ No paras y atacas tú solo\n¿Tú qué habrías hecho? Comenta A o B 👇\n#nba #baloncesto #jordan #tudecides #deporte #historiadeldeporte",
-  "listo": true,
-  "publicado": "2026-12-02T11:41:55+00:00",
-  "media_id": "18058974344809193",
-  "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 70,
-   "comentarios": 0,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "03-chernobil",
-  "titulo": "03 Chernóbil, 1986",
-  "video": "videos/03-chernobil.mp4",
-  "pie": "Vives en Prípiat y anoche algo explotó en la central. ☢️\n🅰️ Te vas ya con tu familia\n🅱️ Esperas en casa\nVota A o B en comentarios. La más votada decide la parte 2 👇\n#historia #chernobil #tudecides #curiosidades #historiaenreels",
-  "publicado": "2026-12-02T13:02:27+00:00",
-  "media_id": "18104554313550968",
-  "listo": true,
-  "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
-   "insights_error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
-  }
- },
- {
-  "id": "d03-top3-penaltis",
-  "titulo": "Top 3 penaltis más legendarios",
-  "video": "videos/d03-top3-penaltis.mp4",
-  "pie": "Los 3 penaltis más legendarios de la historia ⚽\n3️⃣ Baggio, Mundial 94\n2️⃣ Zidane, Mundial 2006\n1️⃣ Panenka, Eurocopa 76\n¿Zidane por detrás de Panenka? 👀 Dime cuál cambiarías de puesto y envíaselo a ese amigo que siempre falla los penaltis 👇\n#futbol #penalti #panenka #zidane #baggio #historiadelfutbol #top3",
-  "listo": true,
-  "comentario": "Para mí el de Zidane es el número 1: picarla en una final del Mundial contra Buffon… ¿o no? 👇",
-  "comentario_id": "18092512118280413",
-  "publicado": "2026-12-02T15:12:27+00:00",
-  "media_id": "18648837511045982",
-  "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 238,
-   "comentarios": 5,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d04-top3-goles",
-  "titulo": "Top 3 goles más imposibles",
-  "video": "videos/d04-top3-goles.mp4",
-  "pie": "Los 3 goles más imposibles de la historia ⚽\n3️⃣ Roberto Carlos, Francia 1997\n2️⃣ Zlatan, Suecia - Inglaterra 2012\n1️⃣ Maradona, México 86\n¿Maradona por delante de Messi? 👀 Dime cuál quitarías del top y envíaselo a ese amigo que dice que Messi es mejor que Maradona 👇\n#futbol #maradona #zlatan #robertocarlos #golazo #historiadelfutbol #top3",
-  "listo": true,
-  "comentario": "Yo sé que Zlatan en el 2 va a picar a más de uno 😅",
-  "comentario_id": "18138132223779796",
-  "publicado": "2026-12-02T20:36:39+00:00",
-  "media_id": "18128378008883779",
-  "enlace": "https://www.instagram.com/reel/DgdbU91z_sZ/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 84,
-   "comentarios": 3,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d05-top3-nba",
-  "titulo": "Top 3 tiros más famosos de la NBA",
-  "video": "videos/d05-top3-nba.mp4",
-  "pie": "Los 3 tiros más famosos de la NBA 🏀\n3️⃣ Kawhi Leonard, 2019\n2️⃣ Ray Allen, Finales 2013\n1️⃣ Michael Jordan, Finales 1998\n¿Jordan por delante de cualquier tiro de LeBron? 🏀 Defiéndete en comentarios y envíaselo a ese amigo que dice que LeBron es mejor que Jordan 👇\n#nba #baloncesto #jordan #kawhileonard #rayallen #lebron #top3",
-  "listo": true,
-  "comentario": "El de Kawhi es el más bonito y lo sabéis 👇",
-  "comentario_id": "17938163976143314",
-  "publicado": "2026-12-03T11:21:44+00:00",
-  "media_id": "18109780976143534",
-  "enlace": "https://www.instagram.com/reel/DgfAnRcB9_f/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 128,
-   "comentarios": 4,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d10-montanas-goles",
-  "titulo": "Montañas de goles: Cristiano en el Madrid vs Messi en el Barça",
-  "video": "videos/d10-montanas-goles.mp4",
-  "pie": "Si juntas todos sus goles en un solo club… ⚽\n⚪ Cristiano, Real Madrid: 450 goles en 438 partidos (9 temporadas)\n🟡 Messi, Barça: 672 goles en 778 partidos (17 temporadas)\n\n¿Qué vale más: la montaña más alta o la más rápida? 👇\n\n#messi #cristiano #realmadrid #barça #futbol #goles",
-  "listo": true,
-  "comentario": "450 en 9 temporadas es una locura… pero 672 son 672 🤯",
-  "comentario_id": "18143084803767253",
-  "publicado": "2026-12-03T13:03:14+00:00",
-  "media_id": "18409598098206297",
-  "enlace": "https://www.instagram.com/reel/DgfMKelNCeB/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 56,
-   "comentarios": 3,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d06-top3-remontadas",
-  "titulo": "Top 3 remontadas más locas",
-  "video": "videos/d06-top3-remontadas.mp4",
-  "pie": "Las 3 remontadas más locas del fútbol ⚽\n3️⃣ Manchester United, final de Champions 1999\n2️⃣ Liverpool, Estambul 2005\n1️⃣ Barcelona 6-1 PSG, 2017\n¿Cuál te dolió más ver? ⚽ Comenta y menciona a quien lo sufrió 👇\n#futbol #championsleague #remontada #barcelona #liverpool #manchesterunited #top3",
-  "listo": true,
-  "comentario": "Si eres del Milan, lo siento 😬",
-  "comentario_id": "18183451501431908",
-  "publicado": "2026-12-03T17:02:25+00:00",
-  "media_id": "18113847029624057",
-  "enlace": "https://www.instagram.com/reel/DgfnlHjhlru/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 19,
-   "comentarios": 2,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d07-top3-records",
-  "titulo": "Top 3 récords que nadie batirá",
-  "video": "videos/d07-top3-records.mp4",
-  "pie": "Los 3 récords que nadie batirá 🏆\n3️⃣ Messi, 91 goles en 2012\n2️⃣ Wilt Chamberlain, 100 puntos en un partido\n1️⃣ Usain Bolt, 9,58 en los 100 metros\n¿Cuál de estos 3 cae primero? 🏃 Apuesta en comentarios y envíaselo a ese amigo que se cree más rápido que Bolt 👇\n#deporte #records #messi #usainbolt #nba #atletismo #top3",
-  "listo": true,
-  "comentario": "Yo digo que ninguno en los próximos 20 años.",
-  "comentario_id": "17917663170481564",
-  "publicado": "2026-12-03T20:41:56+00:00",
-  "media_id": "18130122346675445",
-  "enlace": "https://www.instagram.com/reel/DggAt4_hYPy/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 63,
-   "comentarios": 2,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d12-yamal-messi-18",
-  "titulo": "Lamine vs Messi a los 18",
-  "video": "videos/d12-yamal-messi-18.mp4",
-  "pie": "Lamine Yamal vs Messi antes de cumplir 18 años ⚽🔥\nGoles: Lamine 31 – Messi 1\nAsistencias: Lamine 43 – Messi 0\nTítulos: Lamine 5 (con la Eurocopa) – Messi 1\n\n4-0 para Lamine... pero Messi acabó con 8 Balones de Oro.\n\n¿Lamine llegará a 8? 👇\n\n#futbol #lamineyamal #messi #fcbarcelona #barcelona #balondeoro #parati #viral",
-  "listo": true,
-  "comentario": "4-0 a los 18... pero las carreras se ganan al final 👀",
-  "comentario_id": "18142945594711259",
-  "publicado": "2026-12-03T23:51:56+00:00",
-  "media_id": "18102926342533839",
-  "enlace": "https://www.instagram.com/reel/DggWd0_hnQH/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 655,
-   "comentarios": 54,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d08-top3-mejores",
-  "titulo": "Top 3 mejores del mundo ahora",
-  "video": "videos/d08-top3-mejores.mp4",
-  "pie": "Top 3 mejores jugadores del mundo ahora mismo 🌍⚽\n3️⃣ Lamine Yamal, campeón del mundo con 19 años\n2️⃣ Kylian Mbappé, Bota de Oro y máximo goleador de la historia de los Mundiales\n1️⃣ Harry Kane, Balón de Oro 2026\n\n¿Cambias el orden? Te leo en comentarios 👇\n\n#futbol #lamineyamal #mbappe #harrykane #balondeoro #realmadrid #parati #viral",
-  "listo": false,
-  "comentario": "Haaland fuera del top 3… ¿me he pasado? 👀"
- },
- {
-  "id": "d13-bellingham-fermin",
-  "video": "videos/d13-bellingham-fermin.mp4",
-  "pie": "Fermín vs Bellingham, al VAR ⚽🔥\nGoles esta temporada: Fermín 9 – Bellingham 7\nAsistencias: Fermín 7 – Bellingham 6\nGoles en Clásicos: Bellingham 4 – Fermín 2\nChampions: Bellingham 1 – Fermín 0\n\n2-2. ¿Con quién te quedas? 👇\n\n#futbol #fermin #bellingham #barcelona #realmadrid #parati #viral",
-  "listo": true,
-  "comentario": "103 millones contra uno de la cantera… y empate 👀",
-  "comentario_id": "18166455685436068",
-  "publicado": "2026-12-04T10:21:02+00:00",
-  "media_id": "17980773720073945",
-  "enlace": "https://www.instagram.com/reel/DghecBxuWZB/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 33,
-   "comentarios": 2,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d09-messi-cristiano",
-  "titulo": "Messi vs Cristiano",
-  "video": "videos/d09-messi-cristiano.mp4",
-  "pie": "Messi o Cristiano: hoy no te escapas 🐐\n🔵 Messi: +400 asistencias, 8 Balones de Oro y el Mundial 2022\n🔴 Cristiano: +980 goles oficiales, 5 Champions y rumbo a los 1.000\n\n❤️ Like si eliges a Messi\n💬 Comenta si vas con Cristiano\n\n#futbol #messi #cristianoronaldo #cr7 #realmadrid #barcelona #parati #viral",
-  "listo": true,
-  "comentario": "Yo ya he elegido… pero no lo digo hasta ver cuántos comentarios hay 😏",
-  "comentario_id": "17924029164535110",
-  "publicado": "2026-12-04T13:02:22+00:00",
-  "media_id": "18352929730248504",
-  "enlace": "https://www.instagram.com/reel/Dghw6pCoEtR/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 61,
-   "comentarios": 4,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d11-bolt-ventaja",
-  "titulo": "¿Cuánta ventaja necesitas para ganar a Bolt?",
-  "video": "videos/d11-bolt-ventaja.mp4",
-  "pie": "¿Cuántos metros de ventaja necesitas para ganar a Usain Bolt? 🏃‍♂️⚡\nBolt: 100 m en 9,58 s (récord mundial, Berlín 2009)\nUna persona normal: unos 15 s\n\nCon 20 m te pasa. Con 35 te gana por los pelos. Necesitas 37 😳\n\n¿Cuántos metros le darías a tu amigo el rápido? 👇\n\n#usainbolt #deporte #atletismo #100metros #reto #parati #viral",
-  "listo": true,
-  "comentario": "Yo con 50 metros tampoco lo tengo claro 😅",
-  "comentario_id": "17989836374891833",
-  "publicado": "2026-12-04T17:41:48+00:00",
-  "media_id": "18087624512527240",
-  "enlace": "https://www.instagram.com/reel/DgiQ5hihqOS/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 43,
-   "comentarios": 2,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d14-haaland-mbappe",
-  "titulo": "Haaland vs Mbappé, al VAR",
-  "video": "videos/d14-haaland-mbappe.mp4",
-  "pie": "Haaland vs Mbappé, al VAR 🎰⚽\nGoles esta temporada: Mbappé 20 – Haaland 16\nGoles en Champions: Haaland 62 en 62 – Mbappé 76 en 103\nMundial 2026: Mbappé 10 – Haaland 7\nChampions ganadas: Haaland 1 – Mbappé 0\n\n2-2. ¿Quién es mejor de verdad? 👇\n\n#futbol #haaland #mbappe #mancity #realmadrid #parati #viral",
-  "listo": true,
-  "comentario": "Un gol por partido en Champions… y aun así empate 👀",
-  "comentario_id": "18081242441573845",
-  "publicado": "2026-12-04T20:37:14+00:00",
-  "media_id": "18130777855929837",
-  "enlace": "https://www.instagram.com/reel/Dgik95zyL8Q/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 1,
-   "comentarios": 1,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- },
- {
-  "id": "d15-ruleta-ramos-lamine",
-  "titulo": "La ruleta: Ramos contra Lamine",
-  "video": "videos/d15-ruleta-ramos-lamine.mp4",
-  "pie": "Eres el portero. La ruleta te da a Ramos de defensa… y a Lamine viniendo a por ti 🎡⚽\nRamos: 40 años y más de 30 expulsiones. Lamine: 19.\nLa tercera jugada pasó de verdad: 29 de septiembre de 2023, Barça 1-0 Sevilla 😅\n\n¿A quién meto mañana en la ruleta? 👇\n\n#futbol #lamineyamal #sergioramos #barcelona #realmadrid #parati #viral",
-  "listo": true,
-  "comentario": "Propón el próximo duelo de la ruleta: defensa contra delantero 👇",
-  "comentario_id": "18143907532625333",
-  "publicado": "2026-12-05T13:01:25+00:00",
-  "media_id": "18122275120998753",
-  "enlace": "https://www.instagram.com/reel/DgkVmdjhfEh/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
-   "insights_error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
-  }
- },
- {
-  "id": "d16-ruleta-cannavaro-haaland",
-  "titulo": "La ruleta: Cannavaro contra Haaland",
-  "video": "videos/d16-ruleta-cannavaro-haaland.mp4",
-  "pie": "Eres el portero. La ruleta te da a Cannavaro de defensa… y a Haaland viniendo a por ti 🎡⚽\nCannavaro: 1,76. Haaland: 1,95. 19 centímetros más.\nPero hay un dato real: Cannavaro tiene el Balón de Oro de 2006, el último que ganó un defensa. Haaland, ninguno 🏆\n\n¿A quién meto mañana en la ruleta? 👇\n\n#futbol #haaland #cannavaro #mancity #italia #parati #viral",
-  "listo": true,
-  "comentario": "Propón el próximo duelo de la ruleta: defensa leyenda contra delantero actual 👇",
-  "comentario_id": "18102929645649267",
-  "publicado": "2026-12-06T12:04:10+00:00",
-  "media_id": "18143114068723531",
-  "enlace": "https://www.instagram.com/reel/Dgmz2FOBQay/",
-  "stats": {
-   "fecha": "2026-12-06T12:04:10+00:00",
-   "likes": 0,
-   "comentarios": 1,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
-  }
- }
 ]
