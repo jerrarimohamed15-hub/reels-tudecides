@@ -9,7 +9,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgbzwzJsxVA/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '17910225966599247' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -24,7 +24,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcID2uuBib/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '18188544997420786' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -39,7 +39,7 @@
   "media_id": "18058974344809193",
   "enlace": "https://www.instagram.com/reel/DgceFyNhctY/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 71,
    "comentarios": 0,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -55,7 +55,7 @@
   "listo": true,
   "enlace": "https://www.instagram.com/reel/DgcnWBchh0q/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '18104554313550968' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -72,8 +72,8 @@
   "media_id": "18648837511045982",
   "enlace": "https://www.instagram.com/reel/Dgc2Lj3zYBr/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
-   "likes": 239,
+   "fecha": "2026-12-07T17:01:06+00:00",
+   "likes": 241,
    "comentarios": 5,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -90,7 +90,7 @@
   "media_id": "18128378008883779",
   "enlace": "https://www.instagram.com/reel/DgdbU91z_sZ/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 84,
    "comentarios": 3,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -108,7 +108,7 @@
   "media_id": "18109780976143534",
   "enlace": "https://www.instagram.com/reel/DgfAnRcB9_f/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 128,
    "comentarios": 4,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -126,7 +126,7 @@
   "media_id": "18409598098206297",
   "enlace": "https://www.instagram.com/reel/DgfMKelNCeB/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 56,
    "comentarios": 3,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -144,10 +144,9 @@
   "media_id": "18113847029624057",
   "enlace": "https://www.instagram.com/reel/DgfnlHjhlru/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
-   "likes": 19,
-   "comentarios": 2,
-   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+   "fecha": "2026-12-07T17:01:06+00:00",
+   "error": "400 Unsupported get request. Object with ID '18113847029624057' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
+   "insights_error": "400 Unsupported get request. Object with ID '18113847029624057' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
  },
  {
@@ -162,7 +161,7 @@
   "media_id": "18130122346675445",
   "enlace": "https://www.instagram.com/reel/DggAt4_hYPy/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 63,
    "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -180,8 +179,8 @@
   "media_id": "18102926342533839",
   "enlace": "https://www.instagram.com/reel/DggWd0_hnQH/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
-   "likes": 664,
+   "fecha": "2026-12-07T17:01:06+00:00",
+   "likes": 665,
    "comentarios": 55,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -205,7 +204,7 @@
   "media_id": "17980773720073945",
   "enlace": "https://www.instagram.com/reel/DghecBxuWZB/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 33,
    "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -223,7 +222,7 @@
   "media_id": "18352929730248504",
   "enlace": "https://www.instagram.com/reel/Dghw6pCoEtR/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 62,
    "comentarios": 4,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -241,7 +240,7 @@
   "media_id": "18087624512527240",
   "enlace": "https://www.instagram.com/reel/DgiQ5hihqOS/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 43,
    "comentarios": 2,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -259,7 +258,7 @@
   "media_id": "18130777855929837",
   "enlace": "https://www.instagram.com/reel/Dgik95zyL8Q/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 1,
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -277,7 +276,7 @@
   "media_id": "18122275120998753",
   "enlace": "https://www.instagram.com/reel/DgkVmdjhfEh/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation",
    "insights_error": "400 Unsupported get request. Object with ID '18122275120998753' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation"
   }
@@ -294,7 +293,7 @@
   "media_id": "18143114068723531",
   "enlace": "https://www.instagram.com/reel/Dgmz2FOBQay/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 43,
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -312,7 +311,7 @@
   "media_id": "18141675850643666",
   "enlace": "https://www.instagram.com/reel/DgnVzJYNHRr/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 5,
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -330,7 +329,7 @@
   "media_id": "18081027143753295",
   "enlace": "https://www.instagram.com/reel/Dgnt1HphTXx/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 5,
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -348,7 +347,7 @@
   "enlace": "https://www.instagram.com/reel/Dgm6WcASlK3/",
   "comentario_id": "18097329284194953",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 27,
    "comentarios": 6,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -366,7 +365,7 @@
   "media_id": "18108925019378679",
   "enlace": "https://www.instagram.com/reel/DgoCiHiiBE4/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 42,
    "comentarios": 3,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -384,7 +383,7 @@
   "media_id": "18151105051575589",
   "enlace": "https://www.instagram.com/reel/DgoQRHQpLbv/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
+   "fecha": "2026-12-07T17:01:06+00:00",
    "likes": 1,
    "comentarios": 4,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
@@ -402,8 +401,8 @@
   "media_id": "18118017941126914",
   "enlace": "https://www.instagram.com/reel/DgpfIVOJpt5/",
   "stats": {
-   "fecha": "2026-12-07T13:00:51+00:00",
-   "likes": 0,
+   "fecha": "2026-12-07T17:01:06+00:00",
+   "likes": 29,
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
@@ -415,7 +414,15 @@
   "pie": "«Mbappé es el mejor goleador de la Liga». Los números dicen otra cosa 👀\nRaphinha 21 goles, Mbappé 14 ⚽ y el Barça 8 puntos arriba. ¿Con cuál te quedas? Comenta 1 o 2 👇\n\n#futbol #raphinha #mbappe #barcelona #realmadrid #parati #viral",
   "listo": true,
   "comentario": "1 Raphinha o 2 Mbappé: ¿quién es el mejor goleador de la Liga? 👇",
-  "reservado": "2026-12-07T17:00:03+00:00",
-  "reservado_por": "vm"
+  "comentario_id": "18361048165170095",
+  "publicado": "2026-12-07T17:01:06+00:00",
+  "media_id": "18137616244739333",
+  "enlace": "https://www.instagram.com/reel/Dgp6naIBJTx/",
+  "stats": {
+   "fecha": "2026-12-07T17:01:06+00:00",
+   "likes": 0,
+   "comentarios": 1,
+   "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
+  }
  }
 ]
