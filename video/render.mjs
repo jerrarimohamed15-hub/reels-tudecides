@@ -15,7 +15,7 @@ const server = http.createServer((req, res) => {
 const port = server.address().port;
 
 const mode = process.argv[2] || 'preview';   // preview | full
-const fps = 30;
+const fps = Number(process.env.FPS || 60);
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
 const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
 page.on('console', m => { if (m.type() === 'error') console.log('console:', m.text()); });
@@ -34,7 +34,7 @@ if (mode === 'preview') {
 } else {
   const n = Math.ceil(timing.duration * fps);
   const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',
-    '-i', 'build/voz.mp3', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium',
+    '-i', 'build/voz.mp3', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '16', '-preset', 'slow', '-r', String(fps),
     '-af', 'apad', '-t', String(timing.duration), '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', process.argv[3] || 'build/reel.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
   const t0 = Date.now();
   for (let f = 0; f < n; f++) {
