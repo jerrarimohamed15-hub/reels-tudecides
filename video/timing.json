@@ -1,0 +1,399 @@
+{
+ "duration": 17.7,
+ "words": [
+  {
+   "text": "Casi",
+   "start": 0,
+   "end": 0.32,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "nadie",
+   "start": 0.4,
+   "end": 0.56,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "se",
+   "start": 0.64,
+   "end": 0.72,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "fija",
+   "start": 0.8,
+   "end": 1.04,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "en",
+   "start": 1.08,
+   "end": 1.12,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "esta",
+   "start": 1.24,
+   "end": 1.36,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "flecha.",
+   "start": 1.4,
+   "end": 1.84,
+   "si": 0,
+   "key": true
+  },
+  {
+   "text": "Está",
+   "start": 2.24,
+   "end": 2.48,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "junto",
+   "start": 2.52,
+   "end": 2.72,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "al",
+   "start": 2.76,
+   "end": 2.8,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "dibujo",
+   "start": 2.84,
+   "end": 3.12,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 3.2,
+   "end": 3.28,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "surtidor",
+   "start": 3.36,
+   "end": 3.76,
+   "si": 1,
+   "key": true
+  },
+  {
+   "text": "de",
+   "start": 3.8,
+   "end": 3.84,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "gasolina.",
+   "start": 3.92,
+   "end": 4.4,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "Y",
+   "start": 4.88,
+   "end": 4.96,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "apunta",
+   "start": 5.04,
+   "end": 5.36,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "hacia",
+   "start": 5.52,
+   "end": 5.76,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "un",
+   "start": 5.84,
+   "end": 5.92,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "lado",
+   "start": 6,
+   "end": 6.16,
+   "si": 2,
+   "key": true
+  },
+  {
+   "text": "del",
+   "start": 6.24,
+   "end": 6.32,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "coche.",
+   "start": 6.4,
+   "end": 6.8,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "Ese",
+   "start": 7.28,
+   "end": 7.52,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "es",
+   "start": 7.68,
+   "end": 7.84,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 7.88,
+   "end": 7.92,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "lado",
+   "start": 8,
+   "end": 8.16,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "donde",
+   "start": 8.24,
+   "end": 8.4,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "está",
+   "start": 8.48,
+   "end": 8.6,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 8.64,
+   "end": 8.68,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "depósito.",
+   "start": 8.72,
+   "end": 9.28,
+   "si": 3,
+   "key": true
+  },
+  {
+   "text": "Así",
+   "start": 9.68,
+   "end": 9.92,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "sabes",
+   "start": 9.96,
+   "end": 10.24,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "por",
+   "start": 10.32,
+   "end": 10.4,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "dónde",
+   "start": 10.48,
+   "end": 10.72,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "parar",
+   "start": 10.8,
+   "end": 10.96,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "en",
+   "start": 11,
+   "end": 11.04,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 11.12,
+   "end": 11.16,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "gasolinera.",
+   "start": 11.2,
+   "end": 11.92,
+   "si": 4,
+   "key": true
+  },
+  {
+   "text": "Aunque",
+   "start": 12.08,
+   "end": 12.32,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 12.36,
+   "end": 12.4,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "coche",
+   "start": 12.48,
+   "end": 12.72,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "sea",
+   "start": 12.84,
+   "end": 12.96,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "alquilado",
+   "start": 13.04,
+   "end": 13.52,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "o",
+   "start": 13.56,
+   "end": 13.6,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "prestado.",
+   "start": 13.68,
+   "end": 14.4,
+   "si": 5,
+   "key": true
+  },
+  {
+   "text": "Ya",
+   "start": 14.64,
+   "end": 14.8,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "no",
+   "start": 14.84,
+   "end": 14.88,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "tendrás",
+   "start": 14.92,
+   "end": 15.2,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "que",
+   "start": 15.24,
+   "end": 15.28,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "asomarte",
+   "start": 15.32,
+   "end": 15.68,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "por",
+   "start": 15.76,
+   "end": 15.84,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 15.88,
+   "end": 15.92,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "ventanilla.",
+   "start": 16.04,
+   "end": 16.8,
+   "si": 6,
+   "key": true
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0
+  },
+  {
+   "start": 2.24
+  },
+  {
+   "start": 4.88
+  },
+  {
+   "start": 7.28
+  },
+  {
+   "start": 9.68
+  },
+  {
+   "start": 12.08
+  },
+  {
+   "start": 14.64
+  }
+ ]
+}
