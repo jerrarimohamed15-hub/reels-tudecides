@@ -1,0 +1,479 @@
+{
+ "duration": 25.3,
+ "words": [
+  {
+   "text": "Ese",
+   "start": 0.0,
+   "end": 0.24,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "bolsillo",
+   "start": 0.28,
+   "end": 0.64,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "diminuto",
+   "start": 0.72,
+   "end": 1.12,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 1.2,
+   "end": 1.24,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "tus",
+   "start": 1.28,
+   "end": 1.44,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "vaqueros",
+   "start": 1.52,
+   "end": 1.92,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "tiene",
+   "start": 2.0,
+   "end": 2.32,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "truco.",
+   "start": 2.44,
+   "end": 2.8,
+   "si": 0,
+   "key": true
+  },
+  {
+   "text": "No",
+   "start": 3.28,
+   "end": 3.36,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "es",
+   "start": 3.4,
+   "end": 3.44,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "para",
+   "start": 3.52,
+   "end": 3.68,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "monedas",
+   "start": 3.76,
+   "end": 4.16,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "ni",
+   "start": 4.24,
+   "end": 4.32,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "para",
+   "start": 4.4,
+   "end": 4.48,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 4.56,
+   "end": 4.6,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "mechero.",
+   "start": 4.64,
+   "end": 5.12,
+   "si": 1,
+   "key": true
+  },
+  {
+   "text": "Ya",
+   "start": 5.6,
+   "end": 5.68,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "lo",
+   "start": 5.76,
+   "end": 5.84,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "llevaban",
+   "start": 5.893,
+   "end": 6.16,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "los",
+   "start": 6.24,
+   "end": 6.32,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "primeros",
+   "start": 6.4,
+   "end": 6.72,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "vaqueros",
+   "start": 6.8,
+   "end": 7.12,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 7.2,
+   "end": 7.28,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "siglo",
+   "start": 7.36,
+   "end": 7.6,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "diecinueve.",
+   "start": 7.68,
+   "end": 8.72,
+   "si": 2,
+   "key": true
+  },
+  {
+   "text": "Servía",
+   "start": 8.84,
+   "end": 9.2,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "para",
+   "start": 9.28,
+   "end": 9.36,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "guardar",
+   "start": 9.48,
+   "end": 9.68,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 9.76,
+   "end": 9.84,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "reloj",
+   "start": 9.92,
+   "end": 10.16,
+   "si": 3,
+   "key": true
+  },
+  {
+   "text": "de",
+   "start": 10.24,
+   "end": 10.28,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "bolsillo.",
+   "start": 10.32,
+   "end": 10.88,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "Los",
+   "start": 11.36,
+   "end": 11.44,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "relojes",
+   "start": 11.52,
+   "end": 11.84,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 11.88,
+   "end": 11.92,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "muñeca",
+   "start": 12.0,
+   "end": 12.4,
+   "si": 4,
+   "key": true
+  },
+  {
+   "text": "aún",
+   "start": 12.48,
+   "end": 12.72,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "no",
+   "start": 12.8,
+   "end": 12.88,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "se",
+   "start": 12.92,
+   "end": 12.96,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "llevaban.",
+   "start": 13.04,
+   "end": 13.52,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "Los",
+   "start": 14.24,
+   "end": 14.32,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "remaches",
+   "start": 14.4,
+   "end": 14.72,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 14.76,
+   "end": 14.8,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "cobre",
+   "start": 14.88,
+   "end": 15.2,
+   "si": 5,
+   "key": true
+  },
+  {
+   "text": "tampoco",
+   "start": 15.24,
+   "end": 15.76,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "son",
+   "start": 15.84,
+   "end": 15.92,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "decoración.",
+   "start": 16.04,
+   "end": 16.56,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "Refuerzan",
+   "start": 16.96,
+   "end": 17.44,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "los",
+   "start": 17.48,
+   "end": 17.52,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "bolsillos",
+   "start": 17.6,
+   "end": 18.08,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "para",
+   "start": 18.16,
+   "end": 18.32,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "que",
+   "start": 18.36,
+   "end": 18.4,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "no",
+   "start": 18.48,
+   "end": 18.56,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "se",
+   "start": 18.6,
+   "end": 18.64,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "rompan.",
+   "start": 18.72,
+   "end": 19.2,
+   "si": 6,
+   "key": true
+  },
+  {
+   "text": "Los",
+   "start": 19.68,
+   "end": 19.76,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "patentaron",
+   "start": 19.84,
+   "end": 20.4,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "Jacob",
+   "start": 20.48,
+   "end": 20.8,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "Davis",
+   "start": 21.04,
+   "end": 21.28,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "y",
+   "start": 21.32,
+   "end": 21.36,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "Levi",
+   "start": 21.44,
+   "end": 21.76,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "Strauss",
+   "start": 21.88,
+   "end": 22.24,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "en",
+   "start": 22.32,
+   "end": 22.56,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "1873.",
+   "start": 22.64,
+   "end": 24.4,
+   "si": 7,
+   "key": true
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0
+  },
+  {
+   "start": 3.28
+  },
+  {
+   "start": 5.6
+  },
+  {
+   "start": 8.84
+  },
+  {
+   "start": 11.36
+  },
+  {
+   "start": 14.24
+  },
+  {
+   "start": 16.96
+  },
+  {
+   "start": 19.68
+  }
+ ]
+}

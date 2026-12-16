@@ -1,0 +1,489 @@
+{
+ "duration": 23.62,
+ "words": [
+  {
+   "text": "Las",
+   "start": 0.0,
+   "end": 0.16,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "ventanillas",
+   "start": 0.24,
+   "end": 0.72,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 0.76,
+   "end": 0.8,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "avión",
+   "start": 0.88,
+   "end": 1.2,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "tienen",
+   "start": 1.36,
+   "end": 1.6,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "un",
+   "start": 1.64,
+   "end": 1.68,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "agujero",
+   "start": 1.76,
+   "end": 2.16,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "diminuto.",
+   "start": 2.32,
+   "end": 3.28,
+   "si": 0,
+   "key": true
+  },
+  {
+   "text": "Y",
+   "start": 3.52,
+   "end": 3.6,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "no",
+   "start": 3.68,
+   "end": 3.76,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "es",
+   "start": 3.84,
+   "end": 3.92,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "un",
+   "start": 4.0,
+   "end": 4.04,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "defecto",
+   "start": 4.08,
+   "end": 4.4,
+   "si": 1,
+   "key": true
+  },
+  {
+   "text": "de",
+   "start": 4.44,
+   "end": 4.48,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "fábrica.",
+   "start": 4.56,
+   "end": 5.04,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "Cada",
+   "start": 5.52,
+   "end": 5.68,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "ventanilla",
+   "start": 5.76,
+   "end": 6.24,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "tiene",
+   "start": 6.32,
+   "end": 6.48,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "en",
+   "start": 6.56,
+   "end": 6.64,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "realidad",
+   "start": 6.72,
+   "end": 7.2,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "tres",
+   "start": 7.32,
+   "end": 7.44,
+   "si": 2,
+   "key": true
+  },
+  {
+   "text": "capas.",
+   "start": 7.52,
+   "end": 8.16,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "El",
+   "start": 8.4,
+   "end": 8.48,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "agujero",
+   "start": 8.52,
+   "end": 8.96,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "está",
+   "start": 9.04,
+   "end": 9.24,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "en",
+   "start": 9.28,
+   "end": 9.32,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 9.36,
+   "end": 9.44,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "capa",
+   "start": 9.52,
+   "end": 9.68,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 9.76,
+   "end": 9.84,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "medio.",
+   "start": 9.92,
+   "end": 10.32,
+   "si": 3,
+   "key": true
+  },
+  {
+   "text": "Iguala",
+   "start": 10.72,
+   "end": 11.04,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 11.12,
+   "end": 11.2,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "presión",
+   "start": 11.4,
+   "end": 11.6,
+   "si": 4,
+   "key": true
+  },
+  {
+   "text": "entre",
+   "start": 11.72,
+   "end": 11.84,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "las",
+   "start": 11.92,
+   "end": 12.0,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "capas.",
+   "start": 12.08,
+   "end": 12.48,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "Así",
+   "start": 12.88,
+   "end": 13.2,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 13.36,
+   "end": 13.44,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "capa",
+   "start": 13.52,
+   "end": 13.68,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "exterior",
+   "start": 13.76,
+   "end": 14.08,
+   "si": 5,
+   "key": true
+  },
+  {
+   "text": "aguanta",
+   "start": 14.24,
+   "end": 14.72,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "todo",
+   "start": 14.88,
+   "end": 15.12,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 15.16,
+   "end": 15.2,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "esfuerzo.",
+   "start": 15.28,
+   "end": 15.96,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "Y",
+   "start": 16.16,
+   "end": 16.2,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 16.24,
+   "end": 16.32,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 16.36,
+   "end": 16.4,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "medio",
+   "start": 16.48,
+   "end": 16.8,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "queda",
+   "start": 16.96,
+   "end": 17.12,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 17.16,
+   "end": 17.2,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "reserva.",
+   "start": 17.28,
+   "end": 17.76,
+   "si": 6,
+   "key": true
+  },
+  {
+   "text": "Además",
+   "start": 18.24,
+   "end": 18.72,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "evita",
+   "start": 18.88,
+   "end": 19.2,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "que",
+   "start": 19.24,
+   "end": 19.28,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 19.32,
+   "end": 19.36,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "cristal",
+   "start": 19.44,
+   "end": 19.76,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "se",
+   "start": 19.8,
+   "end": 19.84,
+   "si": 7,
+   "key": false
+  },
+  {
+   "text": "empañe.",
+   "start": 19.92,
+   "end": 20.56,
+   "si": 7,
+   "key": true
+  },
+  {
+   "text": "Mira",
+   "start": 20.8,
+   "end": 21.04,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "bien",
+   "start": 21.08,
+   "end": 21.2,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "la",
+   "start": 21.28,
+   "end": 21.36,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "próxima",
+   "start": 21.4,
+   "end": 21.68,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "vez",
+   "start": 21.76,
+   "end": 21.84,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "que",
+   "start": 21.88,
+   "end": 21.92,
+   "si": 8,
+   "key": false
+  },
+  {
+   "text": "vueles.",
+   "start": 22.0,
+   "end": 22.72,
+   "si": 8,
+   "key": true
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0
+  },
+  {
+   "start": 3.52
+  },
+  {
+   "start": 5.52
+  },
+  {
+   "start": 8.4
+  },
+  {
+   "start": 10.72
+  },
+  {
+   "start": 12.88
+  },
+  {
+   "start": 16.16
+  },
+  {
+   "start": 18.24
+  },
+  {
+   "start": 20.8
+  }
+ ]
+}
