@@ -1,0 +1,399 @@
+{
+ "duration": 21.78,
+ "words": [
+  {
+   "text": "Los",
+   "start": 0.0,
+   "end": 0.24,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "puntos",
+   "start": 0.28,
+   "end": 0.56,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "negros",
+   "start": 0.64,
+   "end": 0.88,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 0.96,
+   "end": 1.04,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "parabrisas",
+   "start": 1.12,
+   "end": 1.76,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "no",
+   "start": 1.92,
+   "end": 2.0,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "son",
+   "start": 2.08,
+   "end": 2.24,
+   "si": 0,
+   "key": false
+  },
+  {
+   "text": "decoración.",
+   "start": 2.32,
+   "end": 3.44,
+   "si": 0,
+   "key": true
+  },
+  {
+   "text": "Esa",
+   "start": 3.48,
+   "end": 3.68,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "franja",
+   "start": 3.72,
+   "end": 4.0,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "negra",
+   "start": 4.08,
+   "end": 4.24,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 4.32,
+   "end": 4.4,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "borde",
+   "start": 4.48,
+   "end": 4.88,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "es",
+   "start": 4.96,
+   "end": 5.04,
+   "si": 1,
+   "key": false
+  },
+  {
+   "text": "cerámica.",
+   "start": 5.12,
+   "end": 6.16,
+   "si": 1,
+   "key": true
+  },
+  {
+   "text": "Va",
+   "start": 6.24,
+   "end": 6.32,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "horneada",
+   "start": 6.427,
+   "end": 6.88,
+   "si": 2,
+   "key": true
+  },
+  {
+   "text": "dentro",
+   "start": 7.0,
+   "end": 7.28,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 7.36,
+   "end": 7.44,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "propio",
+   "start": 7.52,
+   "end": 7.68,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "cristal.",
+   "start": 7.76,
+   "end": 8.8,
+   "si": 2,
+   "key": false
+  },
+  {
+   "text": "Protege",
+   "start": 8.88,
+   "end": 9.12,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 9.2,
+   "end": 9.28,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "pegamento",
+   "start": 9.36,
+   "end": 9.76,
+   "si": 3,
+   "key": true
+  },
+  {
+   "text": "del",
+   "start": 9.84,
+   "end": 9.92,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "parabrisas",
+   "start": 10.0,
+   "end": 10.4,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "del",
+   "start": 10.48,
+   "end": 10.56,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "sol.",
+   "start": 10.64,
+   "end": 11.36,
+   "si": 3,
+   "key": false
+  },
+  {
+   "text": "Sin",
+   "start": 11.44,
+   "end": 11.52,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "ella",
+   "start": 11.6,
+   "end": 12.0,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "los",
+   "start": 12.08,
+   "end": 12.16,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "rayos",
+   "start": 12.24,
+   "end": 12.48,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "ultravioleta",
+   "start": 12.56,
+   "end": 13.12,
+   "si": 4,
+   "key": true
+  },
+  {
+   "text": "lo",
+   "start": 13.2,
+   "end": 13.28,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "degradarían.",
+   "start": 13.32,
+   "end": 14.48,
+   "si": 4,
+   "key": false
+  },
+  {
+   "text": "Los",
+   "start": 14.56,
+   "end": 14.64,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "puntitos",
+   "start": 14.72,
+   "end": 15.2,
+   "si": 5,
+   "key": true
+  },
+  {
+   "text": "suavizan",
+   "start": 15.24,
+   "end": 15.6,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 15.68,
+   "end": 15.76,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "cambio",
+   "start": 15.867,
+   "end": 16.08,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 16.12,
+   "end": 16.16,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "negro",
+   "start": 16.24,
+   "end": 16.56,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "a",
+   "start": 16.6,
+   "end": 16.64,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "transparente.",
+   "start": 16.72,
+   "end": 17.84,
+   "si": 5,
+   "key": false
+  },
+  {
+   "text": "Así",
+   "start": 17.96,
+   "end": 18.32,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "el",
+   "start": 18.4,
+   "end": 18.48,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "cristal",
+   "start": 18.52,
+   "end": 18.8,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "se",
+   "start": 18.88,
+   "end": 18.96,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "calienta",
+   "start": 19.04,
+   "end": 19.4,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "de",
+   "start": 19.44,
+   "end": 19.52,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "forma",
+   "start": 19.72,
+   "end": 19.92,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "más",
+   "start": 19.96,
+   "end": 20.08,
+   "si": 6,
+   "key": false
+  },
+  {
+   "text": "uniforme.",
+   "start": 20.16,
+   "end": 20.88,
+   "si": 6,
+   "key": true
+  }
+ ],
+ "sentences": [
+  {
+   "start": 0
+  },
+  {
+   "start": 3.48
+  },
+  {
+   "start": 6.24
+  },
+  {
+   "start": 8.88
+  },
+  {
+   "start": 11.44
+  },
+  {
+   "start": 14.56
+  },
+  {
+   "start": 17.96
+  }
+ ]
+}
