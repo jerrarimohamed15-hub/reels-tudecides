@@ -986,5 +986,13 @@
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
+ },
+ {
+  "id": "d62-solo-un-titulo",
+  "titulo": "¿Con quién ganó solo un título? (Cristiano: Sporting, Supercopa de Portugal 2002; United 9+, Juve 5, Al Nassr 3)",
+  "video": "videos/d62-solo-un-titulo.mp4",
+  "pie": "¿Con quién ganó Cristiano solo un título? 🏆👀\nEsta semana levantó la Supercopa saudí con el Al Nassr, pero con uno de estos cuatro clubes solo ganó una copa 🤯\nComenta si acertaste 👇 y mándaselo al más fan de Cristiano\n#futbol #cristianoronaldo #cr7 #alnassr #realmadrid #parati #viral",
+  "listo": true,
+  "comentario": "¿Con qué camiseta te gustó más Cristiano? 👇"
  }
 ]
