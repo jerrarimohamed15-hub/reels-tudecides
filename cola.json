@@ -1058,5 +1058,13 @@
    "comentarios": 1,
    "insights_error": "400 (#10) Application does not have permission for this action (code 10)"
   }
+ },
+ {
+  "id": "d66-nino-haaland",
+  "titulo": "¿Quién es este niño? (juego de 3 pistas: Haaland; nació en Inglaterra, 1,63 m sin carrera con 5 años, gol 16 de liga ayer)",
+  "video": "videos/d66-nino-haaland.mp4",
+  "pie": "¿Quién es este niño? 👀⚽\nCon 5 años ya saltaba 1,63 m sin carrera… y ayer volvió a marcar 🤯\nComenta con qué pista lo sacaste: 1, 2 o 3 👇 y mándaselo al que dice que sabe de fútbol\n#futbol #haaland #manchestercity #premierleague #parati #viral #footballquiz",
+  "listo": true,
+  "comentario": "¿Con qué pista lo adivinaste: 1, 2 o 3? 👇"
  }
 ]
